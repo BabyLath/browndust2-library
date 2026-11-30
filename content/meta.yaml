@@ -31,22 +31,5 @@ tags:
 tag_aliases:
   utility: Support
 
-# Roles used on unit guide pages (front matter `role:`).
-roles:
-  - attacker
-  - support
-  - debuffer
-  - healer
-  - defender
-  - utility
-  - Fixed Damage
-  - Damage Reduction
-  - Stamina Drain
-  - Damage Reduction
-  - Scaling DPS
-  - Focus Remove
-  - Action Speed
-  - Debuffmaxxing
-
 # Tiers for a unit guide's damage and support ranks (front matter `ranks:`). Best first.
 ratings: [S, A, B, C, D, F]

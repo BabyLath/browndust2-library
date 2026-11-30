@@ -196,7 +196,7 @@ def unit_guide(cat: Catalog, uid: str, fm: dict, intro: str, sections: list[str]
     if u.get("grade"):
         chips.append(f'<li>{grade_badge(u["grade"])}</li>')
     chips += [f'<li class="swg-guide__tag">[[{e(t)}+]]</li>' for t in u.get("tags") or []]
-    chips += [f'<li class="swg-guide__role">{e(str(r).capitalize())}</li>' for r in roles]
+    chips += [f'<li class="swg-guide__role">{e(str(r))}</li>' for r in roles]
     header = (f'<header class="swg-guide__header" markdown="1">\n\n# {label}\n\n'
               f'<div class="swg-guide__headmeta" markdown="0">'
               + (f'<p class="swg-guide__tagline">{e(str(tagline))}</p>' if tagline else "")

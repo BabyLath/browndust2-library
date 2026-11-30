@@ -491,10 +491,21 @@ class Generator:
             self.err(src, 2, f"unit: '{uid}' should match the file name '{src.stem}'.")
         if not self.check_id(src, 2, "unit", uid, cat.units):
             return body
-        roles_ok = cat.meta.get("roles", [])
-        for r in (fm.get("roles") or ([fm["role"]] if fm.get("role") else [])):
-            if r not in roles_ok:
-                self.err(src, None, f"unknown role '{r}'.{suggest(r, roles_ok)} Use any of: {', '.join(roles_ok)}.")
+        roles = fm.get("roles")
+
+        if roles is None:
+            roles = [fm["role"]] if fm.get("role") else []
+        elif isinstance(roles, str):
+            roles = [roles]
+        elif not isinstance(roles, list) or any(not isinstance(r, str) for r in roles):
+            self.err(
+                src,
+                None,
+                "roles should be a list of strings, e.g. roles: [attacker, Fixed Damage]."
+            )
+            roles = []
+
+        fm = {**fm, "roles": roles}
         tiers = [str(t) for t in cat.meta.get("ratings", [])]
         for key, r in (fm.get("ranks") or {}).items():
             if key not in ("damage", "support"):
