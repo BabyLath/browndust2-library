@@ -31,7 +31,7 @@ seasons:
   - id: s3
     name: Trial Season 3
     start: 2026-10-21
-    expected_end: 2026-12-16
+    end: 2026-12-16
     changes:
       - New Unique-grade pieces added.
       - Cost and stat changes to some existing pieces.
@@ -41,3 +41,19 @@ seasons:
     sources:
       - https://www.browndust2.com/en-us/news/view?id=01M596YE2NBGCVBPVHBHRE5QZJ
       - https://www.browndust2.com/en-us/news/view?id=01M3R3D19KJ39VDW1KHWQSJZN9
+
+  - id: s4
+    name: Trial Season 4
+    start: 2026-12-17
+    expected_end: 2027-02-10
+    boards: []
+    changes:
+      - New unit pieces added and existing unit pieces rebalanced.
+      - Shop refresh cost increases by 1 every 6 refreshes instead of every 5.
+      - Fixed several unit activation conditions and effects for Lathel, Rafina, Venaka, Eleaneer, and Ventana.
+      - Added the Defending tag to two Seir costumes and Glacia. Corrected Sylvia's attack type tags to Close-Range Attack.
+      - Corrected Poison and Regeneration application timing and restricted certain effects to their triggering unit's reference tiles.
+      - Clarified Buff and Debuff selection, random fallback behavior, and several unit, tile, and gear effect descriptions.
+
+    sources:
+      - https://www.browndust2.com/en-us/news/view?id=01M9SWHXM4KCQ9FPFQKS4JRCJ7
