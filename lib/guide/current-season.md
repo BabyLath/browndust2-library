@@ -1,6 +1,6 @@
 ---
 title: Current season strategy
-description: Just tell me what to run. The team, what to buy, and what to skip this season.
+description: Board-by-board walkthrough for Trial Season 4. What to run and how to win.
 order: 0
 icon: lucide/target
 ---
@@ -8,103 +8,241 @@ icon: lucide/target
 # Current season strategy
 
 !!! tip "TL;DR"
-    - **Run Curse.** One attacker, everyone else stacking [[Poison]] & [[Frost]], a healer to stay alive.
-    - **Your core Costumes:** Celia (The Curse) & Nebris (Labyrinth Gatekeeper)
-    - **Get cleanse and remove.** This season's enemy formations steals your buffs and stacks [[Laceration]] on you, so don't forget to bring  [[Cleanse]] & [[Remove]].
-    - **Avoid Stacking Buffs.** Since the enemy steals your buffs, stacking buffs would just be giving away free buffs to the enemy.
-
-
+    - **Boards 1 and 2** fall to almost any attackers.
+    - **Board 3:** reroll for Seir (Demon's Daughter), stack [[Regeneration]] and Freeze, and have a win condition by Stage 10.
+    - **Board 4:** stack Overheat, Regeneration, Max HP, [[Frost]] and Shield around a strong Unique.
+    - **Board 5:** an easier Board 4 with no debuff removal.
     - **Before the season ends, spend every Alea Chip.** Leftovers are wiped.
-
-    - **Note:** This is just one of the many other possible strategies for this season.
-
-No theory, just what to do for this season. If you want to know *why*, read [How to build a team](strategy.md).
+    - **Note:** This is just one of many possible strategies for this season.
 
 
+<div align="center">
 
-## The team
+Special Thanks to solmiru for helping out :Liberta_Smile:
 
-This is the finished board you're building toward. You won't have it in Phase 1; pick the pieces up as the shop offers them, in the order under [What to buy first](#what-to-buy-first).
+</div>
+
+## Board 1: Initiation Stage
 
 ```board
-name: Season 3 Poison
-season: s3
-summary: One attacker, three Poison sources, one healer.
+name: Board 1
+season: s4
+summary: Either starter, plus any attackers.
+total: false
 members:
-  - unit: nebris-labyrinth-gatekeeper
-    role: Poison / Attacker
-    note: Poison Multiplier
-    gear: [mercenary-staff]
-  - unit: celia-the-curse
-    role: Core / Debuffer
-    note: Poison on half her cooldowns. Buy her on sight.
-  - unit: refithea-poolside-fairy
-    role: Cleanse
-    note: A mandatory Costume to take as the enemy stacks [[Laceration]] on you.
-  - unit: scheherazade-pool-party
-    role: Remove
-    note: A mandatory Costume to remove the stacked (and stolen) buffs from the enemy.
-  - unit: cynthia-warmth-within-the-severe-cold
-    role: Frost Debuffer
-    note: Frost helps stop getting your buffs stolen and getting debuffed fast.
-    gear: [knights-necklace]
-
-notes: Mercenary Sword and Mercenary Staff do the same thing. Buy whichever the shop has and give the first one to your attacker.
+  - unit: lecliss-killer-doll
+    role: Defender
+    note: Run 2× (or Sylvia).
+  - unit: sylvia-desert-flower
+    role: Defender
+    note: Alternative to Lecliss, 2×.
 ```
 
-## What to buy first
+Run 2× Lecliss (Killer Doll) or Sylvia (Desert Flower) and fill with any attackers. If you're stuck, <s>skill issue, go play fruit ninja instead</s>.
 
-Recommendations on what to get first, do not take it literally and as it is.
+## Board 2: Initiation Stage Part 2
 
-1. **Celia, The Curse**. Your cheap poison unit. Buy on sight.
-2. **Knight's Necklace** (5). Goes on (NOT) an attacking unit
-3. **Mercenary Staff or Sword** (4). First one on your attacker.
-4. **Liberta, Onsen Manager** (6).
-5. **Curse Tile** (6). Under Celia.
+```board
+name: Board 2
+season: s4
+summary: One starter attacker plus Regeneration.
+total: false
+members:
+  - unit: lecliss-killer-doll
+    role: Defender
+    note: Run 1× (or Sylvia).
+  - unit: sylvia-desert-flower
+    role: Defender
+    note: Alternative to Lecliss.
+  - unit: refithea-pure-white-blessing
+    role: Regeneration
+    note: Regeneration option.
+  - unit: eclipse-dream-bride
+    role: Regeneration
+    note: Regeneration option.
+  - unit: emma-school-queen
+    role: Regeneration
+    note: Regeneration option.
+  - unit: elpis-hand-of-salvation
+    role: Max HP / Regeneration
+    note: Regeneration option.
+  - unit: seir-demons-daughter
+    role: Regeneration
+    note: Regeneration option.
+```
 
-**Can't afford it?** Tap the price tag to reserve it. It stays through the next shop refresh.
+Run 1× Lecliss (Killer Doll) or Sylvia (Desert Flower) and fill with any attackers. For [[Regeneration]], take any of Bride Refi, Bride Eclipse, School Emma, Elpis or Seir (Demon's Daughter).
 
-## Shop cheat sheet
+## Board 3: Sucker Punch
 
-| You see | Do this |
-|---|---|
-| Celia, The Curse | Buy. Always. |
-| Nebris, and you have no attacker | Buy |
-| A second attacker | Skip. Two attackers fight over Stamina. |
-| Knight's Necklace, Mercenary Staff, Mercenary Sword | Optional but Very Great to have |
-| Levia (Overheat) or Palette (Shattered Dream) | Good backups if you have enough stamina for a second attacker. Levia also attacks, so she counts as a second attacker. |
-| Blade (Apostle) | VERY STRONG! ALMOST A GUARANTEED WIN!, but 12 tokens and Mythical grade, so usually only found late game and is quite expensive. |
-| Anything half price | Buy it a Phase early if it's on the list |
-| Armor (Invulnerable or Mercenary) | Optional gear, helpful but can be skipped |
-| Expensive gear not on this page | Skip |
+```board
+name: Board 3 unit pool
+season: s4
+summary: Pick from these; you won't run all of them.
+total: false
+members:
+  - unit: seir-demons-daughter
+    role: Regeneration
+    note: Reroll for her. 1–3 copies.
+  - unit: emma-school-queen
+    role: Regeneration
+    note: 1–3 copies, or Bride Refi.
+  - unit: refithea-pure-white-blessing
+    role: Regeneration
+    note: 1–3 copies, or School Emma.
+  - unit: lecliss-killer-doll
+    role: Defender
+    note: 1 copy (or Sylvia).
+  - unit: sylvia-desert-flower
+    role: Defender
+    note: Alternative to Lecliss.
+  - unit: elpis-hand-of-salvation
+    role: Max HP / Regeneration
+    note: 1–2 copies.
+  - unit: eclipse-dream-bride
+    role: Regeneration
+    note: 1–2 copies.
+  - unit: cynthia-warmth-within-the-severe-cold
+    role: Overheat / Debuffer
+    note: Stacker.
+  - unit: glacia-alice
+    role: Debuffer
+    note: As many as possible
+  - unit: loen-track-and-field-team
+    role: Overheat
+    note: Stacker.
+  - unit: justia-pool-party
+    role: Max HP
+    note: Stacker.
+  - unit: venaka-dj
+    role: Remove / Utility
+    note: Win condition
+  - unit: rou-stray-cat
+    role: Stun
+    note: Win condition
+  - unit: blade-apostle
+    role: Defender
+    note: Win condition
+```
 
-## Phase by phase
+- **Overheat stackers:** Cynthia, Loen (Track and Field). DJ Venaka can sub in.
+- **Max HP stackers:** Elpis, Pool Party Justia.
+- **Win conditions:** Stray Cat Rou (stun), Apostle Blade with high Max HP, multiple Freeze sources, or DJ Venaka with Overheat.
+- **Upgrade targets:** +5 Cynthia, Stray Cat Rou or Elpis.
 
-| When | Do |
-|---|---|
-| **Early Phases** | Shops only roll low grades. Buy Celia and other core units, also great to expand your tiles early. |
-| **Middle Phases** | Make sure you atleast have some core units working and sustain. Don't forget your cleanse and remove. Check View Formation before every battle. |
-| **Late Phases** | All grades show up. Fill gaps, upgrade your Core Units, and reroll up to 4 times if you're still missing a core piece. |
-| **Lost a battle?** | Not a disaster. You still get 10 tokens, the shop refreshes and rerolls reset to 1. You have 5 lives per Board. |
+**How to play it**
 
-## If the enemy has…
+1. Reroll for Seir (Demon's Daughter).
+2. Pick up one defender unit (MG Mamo or Apostle Blade are ideal later).
+3. Stack Regeneration and Freeze while looking for Bride Eclipse and Elpis.
+4. Stages up to 9 should be easy. Have your win condition before or at Stage 10.
 
-Open **View Formation** before every battle. If you see one of these, change one piece:
+## Board 4: Pacifist or a Pass a Fist
 
-| Enemy board | Fix |
-|---|---|
-| Lots of debuffs on you | Add a [[Cleanse]] unit. Refithea (Poolside Fairy) costs 4. |
-| Lots of buffs or Energy Guard | Add a [[Remove]] unit. Scheherazade (Pool Party) costs 5 and heals. |
-| [[Cleanse]] units | Your Poison gets wiped. Add [[Frost]] & [[Laceration]] so they act less. |
-| Fights that drag past a minute | Add more Protection Tiles. End Game is hitting 16 a second by then. |
+```board
+name: Board 4 unit pool
+season: s4
+summary: Pick from these; you won't run all of them.
+total: false
+members:
+  - unit: liatris-rodevs-star
+    role: Attacker
+    note: Early game
+  - unit: lecliss-killer-doll
+    role: Defender
+    note: Early game
+  - unit: sylvia-desert-flower
+    role: Defender
+    note: Early game
+  - unit: blade-apostle
+    role: Defender
+    note: Win condition
+  - unit: lathel-dark-knight
+    role: Defender / Debuffer
+    note: Late swap
+  - unit: cynthia-warmth-within-the-severe-cold
+    role: Overheat / Debuffer
+    note: Level up first
+  - unit: loen-track-and-field-team
+    role: Overheat
+    note: Core
+  - unit: eclipse-dream-bride
+    role: Regeneration
+    note: Core, 1–2 copies.
+  - unit: michaela-beachside-justice
+    role: Utility
+    note: Use to get past Stage 10
+  - unit: refithea-pure-white-blessing
+    role: Regeneration
+    note: Support
+  - unit: emma-school-queen
+    role: Regeneration
+    note: Support
+  - unit: elpis-hand-of-salvation
+    role: Max HP / Regeneration
+    note: Support
+  - unit: palette-shattered-dream
+    role: Debuffer
+    note: Support
+  - unit: venaka-dj
+    role: Remove / Utility
+    note: Flex
+  - unit: rou-red-riding-hood
+    role: Utility
+    note: Flex
+  - unit: justia-pool-party
+    role: Max HP
+    note: Flex
+  - unit: glacia-heavenly-guardian-successor
+    role: Debuffer / Utility
+    note: Win condition
+  - unit: celia-the-descendant-of-the-great-witch
+    role: Healer
+    note: Win condition
+  - unit: rou-stray-cat
+    role: Stun
+    note: Win condition
+```
 
-Keep your counter unit in **Storage** between battles. Storage is free.
+- **Level up first:** Cynthia.
+- **Win conditions:** Heavenly Guardian Glacia, Celia (Descendant of the Great Witch), Apostle Blade, Stray Cat Rou (stun).
 
-## Don't
+Beach Michaela is an easy way to get past Stage 10. Liatris is strong early and can be dropped once you find a Unique to build around.
 
-- Don't run multiple attackers without enough stamina.
-- Don't put the wrong gear on wrong units.
-- Don't sell to change plans. You only get half back.
+**Pacifist route:** stack Regeneration, Frost, Max HP and Overheat, and run anything that mitigates damage. Dark Knight Lathel pairs very well with Palette as the Blind debuff ramps up.
+
+## Board 5: Finish Lap
+
+```board
+name: Board 5 core
+season: s4
+summary: Board 4's core. Fill the rest from the Board 4 pool.
+total: false
+members:
+  - unit: cynthia-warmth-within-the-severe-cold
+    role: Overheat / Debuffer
+    note: Level up first
+  - unit: loen-track-and-field-team
+    role: Overheat
+    note: Core
+  - unit: eclipse-dream-bride
+    role: Regeneration
+    note: Core
+  - unit: michaela-beachside-justice
+    role: Utility
+    note: Core
+  - unit: blade-apostle
+    role: Defender
+    note: Win condition
+  - unit: glacia-heavenly-guardian-successor
+    role: Debuffer / Utility
+    note: Win condition
+  - unit: celia-the-descendant-of-the-great-witch
+    role: Healer
+    note: Win condition
+```
+
+Play it like Board 4. There's no debuff removal, so go all in. Add [[Laceration]] or Shield if you're struggling.
 
 ## Before the season ends
 
