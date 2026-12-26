@@ -106,7 +106,7 @@ members:
     role: Overheat / Debuffer
     note: Stacker.
   - unit: glacia-alice
-    role: Debuffer
+    role: temu Cynthia
     note: As many as possible
   - unit: loen-track-and-field-team
     role: Overheat
@@ -242,7 +242,7 @@ members:
     note: Win condition
 ```
 
-Play it like Board 4. There's no debuff removal, so go all in. Add [[Laceration]] or Shield if you're struggling.
+Basically this board is so easy you can play anything. If struggling play like board 4 and add [[Energy-Guard]]/[[Laceration]] if needed. As the title of the board. Do your finish lap.
 
 ## Before the season ends
 
