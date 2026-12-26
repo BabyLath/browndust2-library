@@ -8,6 +8,10 @@ icon: lucide/history
 
 <!-- Newest first. Add a line here whenever you update data or pages. -->
 
+## December 27, 2026
+
+- Added Trial Season 4 Guide, special thanks for solmiru mwamwa.
+
 ## December 15, 2026
 
 - Added Trial Season 4 to the Seasons page, covering new unit pieces, balance adjustments, shop refresh cost changes, unit fixes, gameplay corrections and clarified skill descriptions. Season 4 begins December 16, 2026.
